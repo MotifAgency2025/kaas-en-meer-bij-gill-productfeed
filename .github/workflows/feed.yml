@@ -1,0 +1,34 @@
+name: Productfeed bijwerken
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: productfeed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Productgegevens ophalen en Framer-links controleren
+        env:
+          SOURCE_FEED_URL: ${{ secrets.SOURCE_FEED_URL }}
+        run: python3 sync.py
+      - name: Gecontroleerde XML publiceren
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- productfeed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Productfeed vernieuwd"
+            git push origin HEAD:main
+          fi

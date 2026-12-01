@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0" version="2.0">
+<channel>
+<lastBuildDate>Tue, 01 Dec 2026 23:45:48 GMT</lastBuildDate><description>Borrelplanken en aanvullende producten van Kaas &amp; Meer bij Gill.</description><title>Kaas &amp; Meer bij Gill</title>
+<link>https://kaasenmeerbijgill.nl/webshop</link>
+<atom:link href="https://raw.githubusercontent.com/MotifAgency2025/kaas-en-meer-bij-gill-productfeed/main/productfeed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <g:id>55450485817687</g:id>
+  <g:sku>BVG-SINT-5</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/seizoenspecial</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>Sinterklaas borrelplank - 5–7 personen</g:title>
+  <g:description>Onze borrelplank voor pakjesavond, met Sinterkaas als middelpunt. Daarnaast oude Woerdenaar, Spaanse manchego en Spaanse gedroogde worst, met sweet chili olijven, feta-tomaattapenade, balsamico-kaneeldip en toast. Voor 5 tot 7 personen. Tijdelijk verkrijgbaar.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/36ZqD7PGFestrU6SM1GNk0NSk.jpg?v=1795724941</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/36ZqD7PGFestrU6SM1GNk0NSk.jpg?v=1795724941</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284039303511</g:item_group_id>
+  <g:price>55.00 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>5–7 personen</g:size>
+</item>
+<item>
+  <g:id>55450493682007</g:id>
+  <g:sku>BVG-EX-NOTEN</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Notenmix</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/macadamia-mix</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>Macadamia mix</g:title>
+  <g:description>Gezouten notenmix met rookamandelen.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/eifjYA0IyoVTWpxArViywBNV8.jpg?v=1795725692</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/eifjYA0IyoVTWpxArViywBNV8.jpg?v=1795725692</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284039795031</g:item_group_id>
+  <g:price>6.95 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Snack Foods &gt; Nut &amp; Seed Snacks</g:google_product_category>
+</item>
+<item>
+  <g:id>55450494763351</g:id>
+  <g:sku>BVG-EX-WIJN-ROOD</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Wijn</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/nius</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>NIUS - Rood</g:title>
+  <g:description>Rood: Tempranillo. Wit: Verdejo/Sauvignon blanc.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/O9L4MbfXap5UvlZKGWkyL7cZsM.jpg?v=1795725903</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/O9L4MbfXap5UvlZKGWkyL7cZsM.jpg?v=1795725903</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284040089943</g:item_group_id>
+  <g:price>10.95 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Beverages &gt; Alcoholic Beverages &gt; Wine</g:google_product_category>
+  <g:color>Rood</g:color>
+</item>
+<item>
+  <g:id>55450494796119</g:id>
+  <g:sku>BVG-EX-WIJN-WIT</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Wijn</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/nius</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>NIUS - Wit</g:title>
+  <g:description>Rood: Tempranillo. Wit: Verdejo/Sauvignon blanc.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/O9L4MbfXap5UvlZKGWkyL7cZsM.jpg?v=1795725903</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/O9L4MbfXap5UvlZKGWkyL7cZsM.jpg?v=1795725903</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284040089943</g:item_group_id>
+  <g:price>10.95 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Beverages &gt; Alcoholic Beverages &gt; Wine</g:google_product_category>
+  <g:color>Wit</g:color>
+</item>
+<item>
+  <g:id>55450500038999</g:id>
+  <g:sku>BVG-EX-OLIJVEN</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Olijven</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/honing-olijven</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>Honing olijven</g:title>
+  <g:description>Spaanse olijven met knoflook en ui.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dj7ViVHMSWp9vXLpJ5CiEMa2qs_05f539ae-a808-419c-a73a-9cb01d26d05b.jpg?v=1792234667</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dj7ViVHMSWp9vXLpJ5CiEMa2qs_05f539ae-a808-419c-a73a-9cb01d26d05b.jpg?v=1792234667</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284040319319</g:item_group_id>
+  <g:price>5.45 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Condiments &amp; Sauces &gt; Olives &amp; Capers &gt; Olives</g:google_product_category>
+</item>
+<item>
+  <g:id>55703397957975</g:id>
+  <g:sku />
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Notenmix</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/noten-melange</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>Noten melange</g:title>
+  <g:description>Ongezouten luxe notenmix.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/mqq2IBV3oYN1DmmtA5HwbQMkcxY_05ff565e-afa1-4403-8af7-ae749eb53390.jpg?v=1792234650</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/mqq2IBV3oYN1DmmtA5HwbQMkcxY_05ff565e-afa1-4403-8af7-ae749eb53390.jpg?v=1792234650</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11353929417047</g:item_group_id>
+  <g:price>6.45 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Snack Foods &gt; Nut &amp; Seed Snacks</g:google_product_category>
+</item>
+<item>
+  <g:id>55703397990743</g:id>
+  <g:sku />
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Notenmix</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/blueberry-mix</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>Blueberry mix</g:title>
+  <g:description>Licht gezouten notenmix met blueberry’s.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/oVk1MzvxHJy13NMi2DqdCnnGNo.jpg?v=1795725737</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/oVk1MzvxHJy13NMi2DqdCnnGNo.jpg?v=1795725737</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11353929482583</g:item_group_id>
+  <g:price>6.45 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Snack Foods &gt; Nut &amp; Seed Snacks</g:google_product_category>
+</item>
+<item>
+  <g:id>55703398056279</g:id>
+  <g:sku />
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Wijn</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/by-latue-bio</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>by Latue BIO - Rood</g:title>
+  <g:description>Rood: Syrah. Wit: Oaked Chardonnay.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dLreBotuTrgg7mNeG0B1uXdu7kA.jpg?v=1795725863</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dLreBotuTrgg7mNeG0B1uXdu7kA.jpg?v=1795725863</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11353929515351</g:item_group_id>
+  <g:price>8.95 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Beverages &gt; Alcoholic Beverages &gt; Wine</g:google_product_category>
+  <g:color>Rood</g:color>
+</item>
+<item>
+  <g:id>55703398089047</g:id>
+  <g:sku />
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Wijn</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/by-latue-bio</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>by Latue BIO - Wit</g:title>
+  <g:description>Rood: Syrah. Wit: Oaked Chardonnay.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dLreBotuTrgg7mNeG0B1uXdu7kA.jpg?v=1795725863</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dLreBotuTrgg7mNeG0B1uXdu7kA.jpg?v=1795725863</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11353929515351</g:item_group_id>
+  <g:price>8.95 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Beverages &gt; Alcoholic Beverages &gt; Wine</g:google_product_category>
+  <g:color>Wit</g:color>
+</item>
+<item>
+  <g:id>55703398154583</g:id>
+  <g:sku />
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Wijn</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/san-marzano-miluna</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>San Marzano Miluna - Rood</g:title>
+  <g:description>Rood: Malvasia Nera/Negroamaro/Sangiovese. Wit: Chardonnay/Malvazia.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/BbekdsY4iMsARqgZGN5ur9d0jo.jpg?v=1795725824</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/BbekdsY4iMsARqgZGN5ur9d0jo.jpg?v=1795725824</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11353929580887</g:item_group_id>
+  <g:price>7.95 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Beverages &gt; Alcoholic Beverages &gt; Wine</g:google_product_category>
+  <g:color>Rood</g:color>
+</item>
+<item>
+  <g:id>55703398187351</g:id>
+  <g:sku />
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Wijn</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/san-marzano-miluna</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>San Marzano Miluna - Wit</g:title>
+  <g:description>Rood: Malvasia Nera/Negroamaro/Sangiovese. Wit: Chardonnay/Malvazia.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/BbekdsY4iMsARqgZGN5ur9d0jo.jpg?v=1795725824</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/BbekdsY4iMsARqgZGN5ur9d0jo.jpg?v=1795725824</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11353929580887</g:item_group_id>
+  <g:price>7.95 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Beverages &gt; Alcoholic Beverages &gt; Wine</g:google_product_category>
+  <g:color>Wit</g:color>
+</item>
+<item>
+  <g:id>55703398220119</g:id>
+  <g:sku />
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Babyvijgen</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/babyvijgen-in-portsiroop</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>Babyvijgen in portsiroop</g:title>
+  <g:description>Zoete vijgen gedrenkt in port.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/x7T2fZOQykPKBNL5xMbYuSG0S8.jpg?v=1795725780</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/x7T2fZOQykPKBNL5xMbYuSG0S8.jpg?v=1795725780</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11353929613655</g:item_group_id>
+  <g:price>5.95 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Fruits &amp; Vegetables &gt; Fresh &amp; Frozen Fruits &gt; Figs</g:google_product_category>
+</item>
+<item>
+  <g:id>55703398285655</g:id>
+  <g:sku />
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Olijven</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/knoflook-olijven</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>Knoflook olijven</g:title>
+  <g:description>Kleine knapperige olijf met verse knoflook.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dj7ViVHMSWp9vXLpJ5CiEMa2qs_05f539ae-a808-419c-a73a-9cb01d26d05b.jpg?v=1792234667</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dj7ViVHMSWp9vXLpJ5CiEMa2qs_05f539ae-a808-419c-a73a-9cb01d26d05b.jpg?v=1792234667</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11353929679191</g:item_group_id>
+  <g:price>3.85 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Condiments &amp; Sauces &gt; Olives &amp; Capers &gt; Olives</g:google_product_category>
+</item>
+<item>
+  <g:id>55703398318423</g:id>
+  <g:sku />
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Olijven</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/sweet-chili-olijven</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>Sweet Chili olijven</g:title>
+  <g:description>Licht pittige Spaanse olijven.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dj7ViVHMSWp9vXLpJ5CiEMa2qs_05f539ae-a808-419c-a73a-9cb01d26d05b.jpg?v=1792234667</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/dj7ViVHMSWp9vXLpJ5CiEMa2qs_05f539ae-a808-419c-a73a-9cb01d26d05b.jpg?v=1792234667</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11353929711959</g:item_group_id>
+  <g:price>4.45 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Condiments &amp; Sauces &gt; Olives &amp; Capers &gt; Olives</g:google_product_category>
+</item>
+</channel>
+</rss>
