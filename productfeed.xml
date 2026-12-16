@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0" version="2.0">
 <channel>
-<lastBuildDate>Tue, 15 Dec 2026 13:54:30 GMT</lastBuildDate><description>Borrelplanken en aanvullende producten van Kaas &amp; Meer bij Gill.</description><title>Kaas &amp; Meer bij Gill</title>
+<lastBuildDate>Wed, 16 Dec 2026 08:31:41 GMT</lastBuildDate><description>Borrelplanken en aanvullende producten van Kaas &amp; Meer bij Gill.</description><title>Kaas &amp; Meer bij Gill</title>
 <link>https://kaasenmeerbijgill.nl/webshop</link>
 <atom:link href="https://raw.githubusercontent.com/MotifAgency2025/kaas-en-meer-bij-gill-productfeed/main/productfeed.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -256,6 +256,213 @@
   <g:item_group_id>11353929711959</g:item_group_id>
   <g:price>4.45 EUR</g:price>
   <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Condiments &amp; Sauces &gt; Olives &amp; Capers &gt; Olives</g:google_product_category>
+</item>
+<item>
+  <g:id>55450475921751</g:id>
+  <g:sku>BVG-KN-2-DOOS</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/de-bourgondier</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>De Bourgondiër - 3–5 personen</g:title>
+  <g:description>Hollandse en Franse kazen, ambachtelijke worsten, tapenade, toast, olijven en chutney. De toegankelijke alleskunner. Een plank die bijna iedereen lekker vindt.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/N1Px5eM2ITgUgS0w9sj4R6mGd6s.jpg?v=1792234632</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/N1Px5eM2ITgUgS0w9sj4R6mGd6s.jpg?v=1792234632</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/k1SQu3X5lpuecRkrhM6dLggxFpg.jpg?v=1792234632</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/brnUV2V5aTfyP6XUQa2DW8f6cN4.jpg?v=1792234632</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/Bk0aMyDFNQW3qHsFMwpX93MbzE.jpg?v=1792234632</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284038320471</g:item_group_id>
+  <g:price>27.50 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>3–5 personen</g:size>
+</item>
+<item>
+  <g:id>55450475987287</g:id>
+  <g:sku>BVG-KN-4-DOOS</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/de-bourgondier</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>De Bourgondiër - 8–10 personen</g:title>
+  <g:description>Hollandse en Franse kazen, ambachtelijke worsten, tapenade, toast, olijven en chutney. De toegankelijke alleskunner. Een plank die bijna iedereen lekker vindt.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/N1Px5eM2ITgUgS0w9sj4R6mGd6s.jpg?v=1792234632</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/N1Px5eM2ITgUgS0w9sj4R6mGd6s.jpg?v=1792234632</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/k1SQu3X5lpuecRkrhM6dLggxFpg.jpg?v=1792234632</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/brnUV2V5aTfyP6XUQa2DW8f6cN4.jpg?v=1792234632</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/Bk0aMyDFNQW3qHsFMwpX93MbzE.jpg?v=1792234632</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284038320471</g:item_group_id>
+  <g:price>41.25 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>8–10 personen</g:size>
+</item>
+<item>
+  <g:id>55450476052823</g:id>
+  <g:sku>BVG-KN-8-DOOS</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/de-bourgondier</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>De Bourgondiër - 13–15 personen</g:title>
+  <g:description>Hollandse en Franse kazen, ambachtelijke worsten, tapenade, toast, olijven en chutney. De toegankelijke alleskunner. Een plank die bijna iedereen lekker vindt.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/N1Px5eM2ITgUgS0w9sj4R6mGd6s.jpg?v=1792234632</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/N1Px5eM2ITgUgS0w9sj4R6mGd6s.jpg?v=1792234632</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/k1SQu3X5lpuecRkrhM6dLggxFpg.jpg?v=1792234632</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/brnUV2V5aTfyP6XUQa2DW8f6cN4.jpg?v=1792234632</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/Bk0aMyDFNQW3qHsFMwpX93MbzE.jpg?v=1792234632</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284038320471</g:item_group_id>
+  <g:price>55.00 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>13–15 personen</g:size>
+</item>
+<item>
+  <g:id>55450478543191</g:id>
+  <g:sku>BVG-KF-2-DOOS</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/de-fijnproever</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>De Fijnproever - 3–5 personen</g:title>
+  <g:description>Brokkelkaas, karaktervolle buitenlandse kazen, exclusieve vleeswaren, tapenades, kaastoast, olijven en vijgencompote. Voor mensen die culinair verrast willen worden.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/PhTUNAwgljNafz5wCJf4kv5RpI_f7ee460e-fbf3-4318-bbf9-b5e9504d4fc5.jpg?v=1792234635</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/PhTUNAwgljNafz5wCJf4kv5RpI_f7ee460e-fbf3-4318-bbf9-b5e9504d4fc5.jpg?v=1792234635</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/N3o4qELbg48CNqRbnBV0R8dWws_62869721-750c-4b58-9ac0-06174def00a2.jpg?v=1792234635</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/D9so2aJ4TXuVeFOFRd5G7OeDgFI.jpg?v=1792234636</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/0I2LhVGgc32QOLU8e5o9CSOVEM.jpg?v=1792234635</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284038648151</g:item_group_id>
+  <g:price>49.50 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>3–5 personen</g:size>
+</item>
+<item>
+  <g:id>55450478608727</g:id>
+  <g:sku>BVG-KF-4-DOOS</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/de-fijnproever</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>De Fijnproever - 8–10 personen</g:title>
+  <g:description>Brokkelkaas, karaktervolle buitenlandse kazen, exclusieve vleeswaren, tapenades, kaastoast, olijven en vijgencompote. Voor mensen die culinair verrast willen worden.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/PhTUNAwgljNafz5wCJf4kv5RpI_f7ee460e-fbf3-4318-bbf9-b5e9504d4fc5.jpg?v=1792234635</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/PhTUNAwgljNafz5wCJf4kv5RpI_f7ee460e-fbf3-4318-bbf9-b5e9504d4fc5.jpg?v=1792234635</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/N3o4qELbg48CNqRbnBV0R8dWws_62869721-750c-4b58-9ac0-06174def00a2.jpg?v=1792234635</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/D9so2aJ4TXuVeFOFRd5G7OeDgFI.jpg?v=1792234636</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/0I2LhVGgc32QOLU8e5o9CSOVEM.jpg?v=1792234635</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284038648151</g:item_group_id>
+  <g:price>74.25 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>8–10 personen</g:size>
+</item>
+<item>
+  <g:id>55450478674263</g:id>
+  <g:sku>BVG-KF-8-DOOS</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/de-fijnproever</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>De Fijnproever - 13–15 personen</g:title>
+  <g:description>Brokkelkaas, karaktervolle buitenlandse kazen, exclusieve vleeswaren, tapenades, kaastoast, olijven en vijgencompote. Voor mensen die culinair verrast willen worden.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/PhTUNAwgljNafz5wCJf4kv5RpI_f7ee460e-fbf3-4318-bbf9-b5e9504d4fc5.jpg?v=1792234635</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/PhTUNAwgljNafz5wCJf4kv5RpI_f7ee460e-fbf3-4318-bbf9-b5e9504d4fc5.jpg?v=1792234635</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/N3o4qELbg48CNqRbnBV0R8dWws_62869721-750c-4b58-9ac0-06174def00a2.jpg?v=1792234635</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/D9so2aJ4TXuVeFOFRd5G7OeDgFI.jpg?v=1792234636</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/0I2LhVGgc32QOLU8e5o9CSOVEM.jpg?v=1792234635</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284038648151</g:item_group_id>
+  <g:price>99.00 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>13–15 personen</g:size>
+</item>
+<item>
+  <g:id>55450484146519</g:id>
+  <g:sku>BVG-KV-2-DOOS</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/de-smaakreiziger</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>De Smaakreiziger - 3–5 personen</g:title>
+  <g:description>Kazen uit Spanje en Italië, Italiaanse charcuterie, zongedroogde tomaten, pesto, scrocchi en Spaanse honing olijven. Een heel ander smaakprofiel, met een vakantiesfeer.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/5Ccy48NyhprHiStWWZwzv4pm72I.jpg?v=1792234639</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/5Ccy48NyhprHiStWWZwzv4pm72I.jpg?v=1792234639</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/DL1fWAU38dWCns5QJHnfKHsJglw_7a1cd09e-dfe3-4782-8d8b-9689293df06b.jpg?v=1792234639</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/CKa27RDQhE3rye8mknIILVeF5Q.jpg?v=1792234639</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/5CJh3dPytWA870FH4RiP8o14kw8.jpg?v=1792234645</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284038943063</g:item_group_id>
+  <g:price>89.50 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>3–5 personen</g:size>
+</item>
+<item>
+  <g:id>55450484212055</g:id>
+  <g:sku>BVG-KV-4-DOOS</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/de-smaakreiziger</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>De Smaakreiziger - 8–10 personen</g:title>
+  <g:description>Kazen uit Spanje en Italië, Italiaanse charcuterie, zongedroogde tomaten, pesto, scrocchi en Spaanse honing olijven. Een heel ander smaakprofiel, met een vakantiesfeer.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/5Ccy48NyhprHiStWWZwzv4pm72I.jpg?v=1792234639</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/5Ccy48NyhprHiStWWZwzv4pm72I.jpg?v=1792234639</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/DL1fWAU38dWCns5QJHnfKHsJglw_7a1cd09e-dfe3-4782-8d8b-9689293df06b.jpg?v=1792234639</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/CKa27RDQhE3rye8mknIILVeF5Q.jpg?v=1792234639</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/5CJh3dPytWA870FH4RiP8o14kw8.jpg?v=1792234645</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284038943063</g:item_group_id>
+  <g:price>134.25 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>8–10 personen</g:size>
+</item>
+<item>
+  <g:id>55450484277591</g:id>
+  <g:sku>BVG-KV-8-DOOS</g:sku>
+  <g:brand>Borrel van Gill</g:brand>
+  <g:product_type>Borrelplank</g:product_type>
+  <g:shipping_weight>0 kg</g:shipping_weight>
+  <g:link>https://kaasenmeerbijgill.nl/webshop/de-smaakreiziger</g:link>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>false</g:identifier_exists>
+  <g:availability>in stock</g:availability>
+  <g:title>De Smaakreiziger - 13–15 personen</g:title>
+  <g:description>Kazen uit Spanje en Italië, Italiaanse charcuterie, zongedroogde tomaten, pesto, scrocchi en Spaanse honing olijven. Een heel ander smaakprofiel, met een vakantiesfeer.</g:description>
+  <g:image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/5Ccy48NyhprHiStWWZwzv4pm72I.jpg?v=1792234639</g:image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/5Ccy48NyhprHiStWWZwzv4pm72I.jpg?v=1792234639</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/DL1fWAU38dWCns5QJHnfKHsJglw_7a1cd09e-dfe3-4782-8d8b-9689293df06b.jpg?v=1792234639</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/CKa27RDQhE3rye8mknIILVeF5Q.jpg?v=1792234639</g:additional_image_link>
+  <g:additional_image_link>https://cdn.shopify.com/s/files/1/1056/8040/4823/files/5CJh3dPytWA870FH4RiP8o14kw8.jpg?v=1792234645</g:additional_image_link>
+  <g:video_link />
+  <g:item_group_id>11284038943063</g:item_group_id>
+  <g:price>179.00 EUR</g:price>
+  <g:google_product_category>Food, Beverages &amp; Tobacco &gt; Food Items &gt; Prepared Foods &gt; Prepared Appetizers &amp; Side Dishes</g:google_product_category>
+  <g:size>13–15 personen</g:size>
 </item>
 </channel>
 </rss>
